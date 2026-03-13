@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">MiniDB logo</title>
+  <desc id="d">Low-level database engine illustration with terminal and storage layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091116"/>
+      <stop offset="55%" stop-color="#12202b"/>
+      <stop offset="100%" stop-color="#173345"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".20"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#93c5fd" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="104" fill="url(#grid)"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="2"/>
+
+  <g transform="translate(72 116)">
+    <rect x="0" y="0" width="368" height="280" rx="34" fill="#0b1723" fill-opacity=".64" stroke="#27445c" stroke-width="2"/>
+    <rect x="26" y="24" width="316" height="122" rx="18" fill="#0c1520" stroke="#355d7a" stroke-width="2"/>
+    <circle cx="48" cy="45" r="5" fill="#f87171"/>
+    <circle cx="66" cy="45" r="5" fill="#fbbf24"/>
+    <circle cx="84" cy="45" r="5" fill="#34d399"/>
+    <path d="M42 66h284" stroke="#1f3344" stroke-width="2"/>
+
+    <g font-family="monospace" font-size="16" fill="#a7f3d0">
+      <text x="44" y="95">&gt; INSERT INTO rows VALUES(...)</text>
+      <text x="44" y="118" fill="#93c5fd">&gt; SELECT * FROM rows;</text>
+    </g>
+
+    <g transform="translate(48 160)">
+      <ellipse cx="76" cy="16" rx="64" ry="16" fill="#123146" stroke="#5eead4" stroke-width="3"/>
+      <path d="M12 16v82c0 10 29 18 64 18s64-8 64-18V16" fill="#0f2638" stroke="#5eead4" stroke-width="3"/>
+      <path d="M12 42c0 10 29 18 64 18s64-8 64-18M12 68c0 10 29 18 64 18s64-8 64-18" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(214 164)">
+      <rect x="0" y="0" width="106" height="108" rx="16" fill="#0f2130" stroke="#60a5fa" stroke-width="3"/>
+      <path d="M20 30h66M20 54h66M20 78h40" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M72 78l14 0" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#1e293b">
+        <rect x="18" y="88" width="14" height="10" rx="3"/>
+        <rect x="36" y="88" width="14" height="10" rx="3"/>
+        <rect x="54" y="88" width="14" height="10" rx="3"/>
+      </g>
+    </g>
+  </g>
+</svg>

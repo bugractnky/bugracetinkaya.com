@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">Distributed Graph Engine logo</title>
+  <desc id="d">Partitioned graph processing illustration with connected nodes and cross-shard links.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091018"/>
+      <stop offset="55%" stop-color="#131c2c"/>
+      <stop offset="100%" stop-color="#1d203e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="44%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity=".20"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#a5b4fc" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="104" fill="url(#grid)"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="2"/>
+
+  <g transform="translate(72 124)">
+    <rect x="0" y="0" width="368" height="264" rx="34" fill="#0b1624" fill-opacity=".66" stroke="#2f3f59" stroke-width="2"/>
+    <rect x="22" y="22" width="324" height="220" rx="22" fill="#0f172a" stroke="#384f71" stroke-width="2"/>
+    <path d="M184 32v200" stroke="url(#accent)" stroke-width="3" stroke-dasharray="8 8" opacity=".6"/>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#60a5fa" stroke-width="3" opacity=".75">
+        <path d="M64 72l48-26 44 36 12 52-38 36-52-22-14-76"/>
+        <path d="M112 46l18 124"/>
+        <path d="M64 72l92 10"/>
+      </g>
+      <g stroke="#a78bfa" stroke-width="3" opacity=".75">
+        <path d="M214 158l52-24 48 22 16-70-42-40-56 18-18 94"/>
+        <path d="M232 64l82 92"/>
+        <path d="M266 134l22-88"/>
+      </g>
+      <g stroke="url(#accent)" stroke-width="2.5" opacity=".65">
+        <path d="M156 82l232 84"/>
+        <path d="M130 170l232-114"/>
+        <path d="M168 134l214 16"/>
+      </g>
+    </g>
+
+    <g>
+      <g fill="#0f172a" stroke-width="3">
+        <circle cx="64" cy="72" r="10" stroke="#60a5fa"/>
+        <circle cx="112" cy="46" r="10" stroke="#60a5fa"/>
+        <circle cx="156" cy="82" r="10" stroke="#60a5fa"/>
+        <circle cx="168" cy="134" r="10" stroke="#60a5fa"/>
+        <circle cx="130" cy="170" r="10" stroke="#60a5fa"/>
+        <circle cx="78" cy="148" r="10" stroke="#60a5fa"/>
+        <circle cx="214" cy="158" r="10" stroke="#a78bfa"/>
+        <circle cx="266" cy="134" r="10" stroke="#a78bfa"/>
+        <circle cx="314" cy="156" r="10" stroke="#a78bfa"/>
+        <circle cx="330" cy="86" r="10" stroke="#a78bfa"/>
+        <circle cx="288" cy="46" r="10" stroke="#a78bfa"/>
+        <circle cx="232" cy="64" r="10" stroke="#a78bfa"/>
+      </g>
+      <circle cx="168" cy="134" r="4" fill="#22d3ee"/>
+      <circle cx="266" cy="134" r="4" fill="#22d3ee"/>
+    </g>
+
+    <g transform="translate(26 190)">
+      <rect x="0" y="0" width="120" height="30" rx="10" fill="#102034" stroke="#60a5fa" stroke-width="2"/>
+      <rect x="196" y="0" width="146" height="30" rx="10" fill="#171932" stroke="#a78bfa" stroke-width="2"/>
+      <text x="60" y="20" text-anchor="middle" font-size="12" font-family="monospace" fill="#bfdbfe">worker A</text>
+      <text x="269" y="20" text-anchor="middle" font-size="12" font-family="monospace" fill="#ddd6fe">worker B</text>
+    </g>
+  </g>
+</svg>

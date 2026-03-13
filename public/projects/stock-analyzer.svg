@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">Stock Analyzer logo</title>
+  <desc id="d">Financial chart panel with candlesticks and trend analysis overlay.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07120f"/>
+      <stop offset="55%" stop-color="#0f201e"/>
+      <stop offset="100%" stop-color="#122c38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="52%" cy="46%" r="64%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#86efac" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="104" fill="url(#grid)"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#dcfce7" stroke-opacity=".08" stroke-width="2"/>
+
+  <g transform="translate(68 120)">
+    <rect x="0" y="0" width="376" height="272" rx="34" fill="#08161a" fill-opacity=".66" stroke="#244447" stroke-width="2"/>
+    <rect x="24" y="24" width="328" height="224" rx="22" fill="#0d1c21" stroke="#2d5960" stroke-width="2"/>
+    <path d="M42 64H334M42 104H334M42 144H334M42 184H334" stroke="#1f3c3f" stroke-width="1.5"/>
+    <path d="M80 40V232M132 40V232M184 40V232M236 40V232M288 40V232" stroke="#1a3336" stroke-width="1.5"/>
+
+    <g>
+      <path d="M70 176v30M96 148v52M122 158v36M148 120v64M174 132v48M200 96v78M226 114v60M252 84v90M278 104v70"
+            stroke="#93c5fd" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+      <g fill="#0f172a" stroke-width="3">
+        <rect x="63" y="164" width="14" height="18" rx="4" fill="#1f2937" stroke="#f87171"/>
+        <rect x="89" y="134" width="14" height="22" rx="4" fill="#1f2937" stroke="#34d399"/>
+        <rect x="115" y="148" width="14" height="18" rx="4" fill="#1f2937" stroke="#f87171"/>
+        <rect x="141" y="104" width="14" height="30" rx="4" fill="#1f2937" stroke="#34d399"/>
+        <rect x="167" y="118" width="14" height="20" rx="4" fill="#1f2937" stroke="#f87171"/>
+        <rect x="193" y="80" width="14" height="28" rx="4" fill="#1f2937" stroke="#34d399"/>
+        <rect x="219" y="100" width="14" height="22" rx="4" fill="#1f2937" stroke="#34d399"/>
+        <rect x="245" y="68" width="14" height="28" rx="4" fill="#1f2937" stroke="#34d399"/>
+        <rect x="271" y="92" width="14" height="20" rx="4" fill="#1f2937" stroke="#f87171"/>
+      </g>
+      <path d="M70 182C96 172 120 170 148 138C173 109 204 112 228 101C251 90 270 95 292 78"
+            fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M292 78l-10 2 5 9" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(258 176)">
+      <rect x="0" y="0" width="82" height="52" rx="12" fill="#0f2025" stroke="#34d399" stroke-width="2"/>
+      <text x="41" y="20" text-anchor="middle" font-size="14" font-family="monospace" fill="#bbf7d0">+12.4%</text>
+      <text x="41" y="38" text-anchor="middle" font-size="12" font-family="monospace" fill="#93c5fd">trend up</text>
+    </g>
+  </g>
+</svg>

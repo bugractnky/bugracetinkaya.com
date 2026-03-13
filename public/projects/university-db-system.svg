@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">University DB System logo</title>
+  <desc id="d">Database and university building themed illustration in a blue neon style.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081722"/>
+      <stop offset="55%" stop-color="#10253d"/>
+      <stop offset="100%" stop-color="#14344d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#93c5fd" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="104" fill="url(#grid)"/>
+
+  <g opacity=".9">
+    <circle cx="84" cy="84" r="6" fill="#22d3ee"/>
+    <circle cx="104" cy="84" r="6" fill="#60a5fa"/>
+    <circle cx="124" cy="84" r="6" fill="#f59e0b"/>
+  </g>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="2"/>
+
+  <g transform="translate(80 136)">
+    <rect x="0" y="0" width="352" height="240" rx="32" fill="#0b1a26" fill-opacity=".62" stroke="#27445c" stroke-width="2"/>
+    <rect x="26" y="26" width="300" height="188" rx="24" fill="#0f2130" stroke="#365b79" stroke-width="2" opacity=".9"/>
+
+    <g transform="translate(56 44)">
+      <path d="M28 24h156l20 16H8z" fill="#12293a" stroke="#7dd3fc" stroke-width="3"/>
+      <path d="M16 44h180" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
+      <path d="M34 44v86M74 44v86M114 44v86M154 44v86" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+      <path d="M22 130h184" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>
+      <path d="M48 62v50M88 62v50M128 62v50M168 62v50" stroke="#1e293b" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+    </g>
+
+    <g transform="translate(206 56)">
+      <ellipse cx="60" cy="16" rx="48" ry="16" fill="#143247" stroke="#5eead4" stroke-width="3"/>
+      <path d="M12 16v66c0 9 21 16 48 16s48-7 48-16V16" fill="#112739" stroke="#5eead4" stroke-width="3"/>
+      <path d="M12 38c0 9 21 16 48 16s48-7 48-16" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".9"/>
+      <path d="M12 60c0 9 21 16 48 16s48-7 48-16" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".7"/>
+      <path d="M12 82c0 9 21 16 48 16s48-7 48-16" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".5"/>
+    </g>
+
+    <path d="M42 198H310" stroke="url(#accent)" stroke-width="3" opacity=".45"/>
+    <path d="M42 214H250" stroke="url(#accent)" stroke-width="2" opacity=".25"/>
+  </g>
+</svg>

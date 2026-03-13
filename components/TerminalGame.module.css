@@ -1,0 +1,85 @@
+.terminalContainer {
+  background-color: #232629;
+  color: #eaeaea;
+  font-family: 'Fira Mono', 'Consolas', 'Courier New', monospace;
+  padding: 24px 16px 16px 16px;
+  height: 70vh;
+  overflow-y: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 16px #000a;
+  max-width: 700px;
+  margin: 40px auto;
+  border: 1.5px solid #232629;
+  position: relative;
+}
+
+.terminalLines {
+  padding: 0;
+}
+
+.terminalLine {
+  white-space: pre-wrap;
+  margin: 0;
+  font-size: 1.04rem;
+  letter-spacing: 0.1px;
+  text-shadow: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.terminalPrompt {
+  margin-right: 4px;
+  font-weight: normal;
+  user-select: none;
+  text-shadow: none;
+  display: flex;
+  align-items: center;
+}
+
+.promptUser {
+  color: #e7c547;
+}
+.promptAt {
+  color: #eaeaea;
+}
+.promptHost {
+  color: #c82829;
+}
+.promptColon {
+  color: #eaeaea;
+}
+.promptPath {
+  color: #b5bd68;
+}
+.promptDollar {
+  color: #eaeaea;
+  margin-left: 2px;
+}
+
+.terminalInputLine {
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+}
+
+.terminalInput {
+  background: none;
+  border: none;
+  color: #eaeaea;
+  font-family: inherit;
+  font-size: 1.04rem;
+  outline: none;
+  width: 100%;
+  caret-color: #e7c547;
+  text-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+
+.terminalInput:focus {
+  outline: none;
+  background: none;
+  border-radius: 0;
+} 

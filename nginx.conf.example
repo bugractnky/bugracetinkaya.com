@@ -1,0 +1,56 @@
+# Nginx configuration example for LinkedIn bot optimization
+# Place this configuration in your nginx server block
+
+server {
+    listen 80;
+    server_name www.bugracetinkaya.com bugracetinkaya.com;
+    
+    # Root directory
+    root /var/www/bugracetinkaya.com/public;
+    index index.html index.htm;
+    
+    # Allow LinkedIn bot and other social media bots
+    location / {
+        # Allow LinkedIn bot specifically
+        if ($http_user_agent ~* "LinkedInBot") {
+            allow all;
+        }
+        
+        # Allow other social media bots
+        if ($http_user_agent ~* "Twitterbot|facebookexternalhit|WhatsApp") {
+            allow all;
+        }
+        
+        # Default allow for all other requests
+        allow all;
+        
+        # Your existing location configuration here
+        try_files $uri $uri/ /index.html;
+    }
+    
+    # Cache static assets
+    location ~* \.(css|js|png|jpg|jpeg|gif|ico|svg)$ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+    
+    # Gzip compression
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types
+        text/plain
+        text/css
+        text/xml
+        text/javascript
+        application/javascript
+        application/xml+rss
+        application/json;
+    
+    # Security headers
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header X-XSS-Protection "1; mode=block" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "no-referrer-when-downgrade" always;
+    add_header Content-Security-Policy "default-src 'self' http: https: data: blob: 'unsafe-inline'" always;
+}

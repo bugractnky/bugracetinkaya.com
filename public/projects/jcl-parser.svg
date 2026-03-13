@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">JCL Parser logo</title>
+  <desc id="d">Mainframe job control document and parsing tree illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a121b"/>
+      <stop offset="55%" stop-color="#151f2e"/>
+      <stop offset="100%" stop-color="#231f3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="48%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#c4b5fd" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="104" fill="url(#grid)"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#e2e8f0" stroke-opacity=".08" stroke-width="2"/>
+
+  <g transform="translate(80 116)">
+    <rect x="0" y="0" width="352" height="280" rx="34" fill="#0b1624" fill-opacity=".64" stroke="#33415a" stroke-width="2"/>
+    <rect x="34" y="28" width="176" height="224" rx="18" fill="#101a2a" stroke="#6d7cff" stroke-width="2"/>
+    <path d="M178 28h32v32" fill="#142137" stroke="#6d7cff" stroke-width="2"/>
+    <path d="M178 28l32 32" stroke="#6d7cff" stroke-width="2"/>
+
+    <g stroke="url(#accent)" stroke-width="3" stroke-linecap="round">
+      <path d="M56 66H142"/>
+      <path d="M56 92H170"/>
+      <path d="M56 118H130"/>
+      <path d="M56 144H166"/>
+      <path d="M56 170H118"/>
+      <path d="M56 196H154"/>
+    </g>
+
+    <g transform="translate(50 72)" fill="none" stroke="#b6f0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+      <path d="M18 18L0 38l18 20"/>
+      <path d="M114 18l18 20-18 20"/>
+      <path d="M58 12L44 64"/>
+    </g>
+
+    <g transform="translate(224 52)">
+      <rect x="0" y="0" width="94" height="52" rx="12" fill="#122233" stroke="#7dd3fc" stroke-width="3"/>
+      <text x="47" y="32" text-anchor="middle" font-size="20" font-family="monospace" fill="#dbeafe">JOB</text>
+      <path d="M47 52v26" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="47" cy="92" r="8" fill="#0f172a" stroke="#22d3ee" stroke-width="3"/>
+      <path d="M47 100v26M47 126h-56M47 126h56" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="-9" cy="126" r="8" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+      <circle cx="103" cy="126" r="8" fill="#0f172a" stroke="#a78bfa" stroke-width="3"/>
+      <path d="M-9 134v22M103 134v22" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="-9" cy="168" r="7" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+      <circle cx="103" cy="168" r="7" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

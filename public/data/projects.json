@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Port Vision Inspection",
+    "description": "YOLO-based port inspection desktop app with a Tkinter GUI for plate detection, container ISO number reading (ISO 6346 normalization), and seal/damage checks on images and video.",
+    "tech": ["Python", "YOLO", "OpenCV", "Tkinter"],
+    "image": "/projects/port-vision-inspection.svg",
+    "link": "https://github.com/bugractnky/port-vision-inspection"
+  },
+  {
+    "title": "Orderify Microservices Demo",
+    "description": "A modular microservices system using Spring Boot and Docker.",
+    "tech": ["Spring Boot", "Microservices", "PostgreSQL", "Redis", "Docker"],
+    "image": "/projects/orderify.svg",
+    "link": "https://github.com/bugractnky/orderify-app"
+  },
+  {
+    "title": "Distributed Graph Engine",
+    "description": "Pregel-style graph engine written in C with Python wrapper.",
+    "tech": ["C", "Python", "PageRank", "SSSP"],
+    "image": "/projects/distributed-graph-engine.svg",
+    "link": "https://github.com/bugractnky/distributed-graph-engine"
+  }
+]
